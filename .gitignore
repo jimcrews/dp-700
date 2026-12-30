@@ -1,0 +1,12 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Spark / Python artifacts
+spark-warehouse/
+metastore_db/
+derby.log
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
